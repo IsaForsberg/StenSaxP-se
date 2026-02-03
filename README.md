@@ -8,5 +8,5 @@ Spela mot datorn och se vem som vinner!
 - Datorn väljer slumpmässigt
 - Resultatet visas direkt (vinst, förlust eller oavgjort)
 - Enkel och interaktiv design i webbläsaren
-
+- Starta ett automatiskt spel
 
