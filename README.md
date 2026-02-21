@@ -1,12 +1,16 @@
-# ✊✌️🖐️ Sten–Sax–Påse
+# ✊✌️🖐️  Rock–Paper–Scissors
 
-Ett klassiskt **Sten–Sax–Påse-spel** byggt i JavaScript, HTML och CSS.  
-Spela mot datorn och se vem som vinner!
+A classic Rock–Paper–Scissors game built with JavaScript, HTML, and CSS.
+Play against the computer and see who comes out on top!
 
- Funktioner
-- Välj mellan sten, sax eller påse
-- Datorn väljer slumpmässigt
-- Resultatet visas direkt (vinst, förlust eller oavgjort)
-- Enkel och interaktiv design i webbläsaren
-- Starta ett automatiskt spel
+Features
+Choose between rock, paper, or scissors
+
+The computer makes a random choice
+
+Instant result display (win, lose, or draw)
+
+Simple and interactive browser‑based design
+
+Start an automated game mode
 
